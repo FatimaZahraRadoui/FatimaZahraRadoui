@@ -1,6 +1,6 @@
-<div align="center">Hi, I'm Fatima Zahra 👋
+<div align="center">**Hi, I'm Fatima Zahra 👋
 Software Engineering Student | Aspiring AI Engineer
-Machine Learning · Deep Learning · Cybersecurity · Secure AI Systems
+Machine Learning · Deep Learning · Cybersecurity · Secure AI Systems**
 
 Exploring how to build intelligent systems that are useful, reliable, and secure.
 </div>About Me
@@ -65,7 +65,7 @@ Currently Learning
 - Secure development practices for AI-powered applications.
 Let's Connect
 I'm always interested in learning, collaborating on meaningful projects, and connecting with people working in AI and cybersecurity.
-- GitHub: @FatimaZahra-maker
-- LinkedIn: Add your LinkedIn profile URL here
+- GitHub: @FatimaZahraRadoui
+- LinkedIn: www.linkedin.com/in/fatima-zahra-r-06022234a
 <div align="center">Learning continuously. Building thoughtfully. Making AI more secure.
 </div>
