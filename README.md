@@ -1,6 +1,6 @@
-<div align="center">**Hi, I'm Fatima Zahra 👋
+<div align="center">Hi, I'm Fatima Zahra 👋
 Software Engineering Student | Aspiring AI Engineer
-Machine Learning · Deep Learning · Cybersecurity · Secure AI Systems**
+Machine Learning · Deep Learning · Cybersecurity · Secure AI Systems
 
 Exploring how to build intelligent systems that are useful, reliable, and secure.
 </div>About Me
