@@ -69,3 +69,15 @@ I'm always interested in learning, collaborating on meaningful projects, and con
 - LinkedIn: www.linkedin.com/in/fatima-zahra-r-06022234a
 <div align="center">Learning continuously. Building thoughtfully. Making AI more secure.
 </div>
+
+## GitHub Statistics
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=FatimaZahraRadoui&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FatimaZahraRadoui&layout=compact&theme=github_dark&hide_border=true" />
+
+<img width="90%" src="https://streak-stats.demolab.com?user=FatimaZahraRadoui&theme=github-dark-blue&hide_border=true" />
+
+</div>
